@@ -7,3 +7,4 @@ At the high level there are several components:
 * Backend API
 * Wi-Fi connected controller
 * Sensors and switches getting data and doing some actual work
+<img width="1028" height="603" alt="image" src="https://github.com/user-attachments/assets/3620467b-e0fc-4a95-ac10-67295e8d1a80" />
