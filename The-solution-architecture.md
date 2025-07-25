@@ -25,6 +25,8 @@ Considering the fact that this is a hoppy project the solution is limited to sim
 * up to 5 sensors to 1 controller should be supported with 30-60 seconds update interval 
 * up to 5 switches to 1 controller should be supported
 * up to 10 controllers should be supported by API
+2. Battery requirements
+* sensors and switches should work on a battery with variety of voltages - Li-ion (3.0-4.2 V), LiFePo4 (2.8-3.6 V) without stabilization
 
 # Solution implementation
 1. Solution will be implemented using C# and .NET as much as possible because I like it and it will be ideal for a hoppy project considering performance requirements.
