@@ -10,11 +10,11 @@ At the high level there are several components:
 <img width="761" height="500" alt="image" src="https://github.com/user-attachments/assets/1d61e12a-607c-4238-87f8-a6c52f1b307f" />
 
 # Solution goals
-1. The project solution should be implemented with these goals in mind:
-1. Simplicity - keep it simple so less moving part can break something
-1. Extensibility - if needs come the solution should be extendable to support future needs
-1. Testability - should be testable and tests can be trusted
-1. Work - that's given
+The project solution should be implemented with these goals in mind:
+1. Simplicity - keep it simple so less moving part can break something.
+1. Extensibility - if needs come the solution should be extendable to support future needs.
+1. Testability - should be testable and tests can be trusted.
+1. Work - that's given.
 1. Cheap - this is a hoppy project, remember.
 
 # Solution constrains
@@ -22,14 +22,14 @@ Considering the fact that this is a hoppy project the solution is limited to sim
 
 # Non functional requirements
 1. Performance requirement
-> up to 5 sensors to 1 controller should be supported with 30-60 seconds update interval 
-> up to 5 switches to 1 controller should be supported
-> up to 10 controllers should be supported by API
+* up to 5 sensors to 1 controller should be supported with 30-60 seconds update interval 
+* up to 5 switches to 1 controller should be supported
+* up to 10 controllers should be supported by API
 
 # Solution implementation
-1. Solution will be implemented using C# and .NET as much as possible because I like it and it will be ideal for a hoppy project considering performance requirements
-1. For the Web Site Blazor Hybrid will be used because it won't delute the technology stack 
-1. Controllers will be based on ESP32 because they have onboard Wi-Fi and a lot of GPIO
+1. Solution will be implemented using C# and .NET as much as possible because I like it and it will be ideal for a hoppy project considering performance requirements.
+1. For the Web Site Blazor Hybrid will be used because it won't delute the technology stack.
+1. Controllers will be based on ESP32 because they have onboard Wi-Fi and a lot of GPIO.
 1. Sensors will use bare Atmel microcontrollers due to their cheapness and independency from additional components. 
 
 
